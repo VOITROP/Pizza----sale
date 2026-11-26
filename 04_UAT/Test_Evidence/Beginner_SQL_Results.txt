@@ -1,0 +1,162 @@
+Total_Revenue       
+--------------------
+           817860.05
+
+(1 rows affected)
+Avg_Order_Value     
+--------------------
+               38.31
+
+(1 rows affected)
+Total_Pizzas_Sold
+-----------------
+            49574
+
+(1 rows affected)
+Total_Orders
+------------
+       21350
+
+(1 rows affected)
+Avg_Pizzas_Per_Order
+--------------------
+                2.32
+
+(1 rows affected)
+Changed language setting to us_english.
+Order_Day                      Total_Orders
+------------------------------ ------------
+Monday                                 2794
+Tuesday                                2973
+Wednesday                              3024
+Thursday                               3239
+Friday                                 3538
+Saturday                               3158
+Sunday                                 2624
+
+(7 rows affected)
+Order_Year  Order_Month Total_Orders
+----------- ----------- ------------
+       2015           1         1845
+       2015           2         1685
+       2015           3         1840
+       2015           4         1799
+       2015           5         1853
+       2015           6         1773
+       2015           7         1935
+       2015           8         1841
+       2015           9         1661
+       2015          10         1646
+       2015          11         1792
+       2015          12         1680
+
+(12 rows affected)
+pizza_category                                     Total_Revenue        Revenue_Percent     
+-------------------------------------------------- -------------------- --------------------
+Classic                                                       220053.10                26.91
+Supreme                                                       208197.00                25.46
+Chicken                                                       195919.50                23.96
+Veggie                                                        193690.45                23.68
+
+(4 rows affected)
+pizza_size                                         Total_Revenue        Revenue_Percent     
+-------------------------------------------------- -------------------- --------------------
+L                                                             375318.70                45.89
+M                                                             249382.25                30.49
+S                                                             178076.50                21.77
+XL                                                             14076.00                 1.72
+XXL                                                             1006.60                  .12
+
+(5 rows affected)
+pizza_category                                     Total_Quantity_Sold
+-------------------------------------------------- -------------------
+Classic                                                          14888
+Supreme                                                          11987
+Veggie                                                           11649
+Chicken                                                          11050
+
+(4 rows affected)
+pizza_name                                         Total_Revenue           
+-------------------------------------------------- ------------------------
+The Thai Chicken Pizza                                             43434.25
+The Barbecue Chicken Pizza                                          42768.0
+The California Chicken Pizza                                        41409.5
+The Classic Deluxe Pizza                                            38180.5
+The Spicy Italian Pizza                                            34831.25
+
+(5 rows affected)
+pizza_name                                         Total_Revenue           
+-------------------------------------------------- ------------------------
+The Brie Carre Pizza                                     11588.499813079834
+The Green Garden Pizza                                             13955.75
+The Spinach Supreme Pizza                                          15277.75
+The Mediterranean Pizza                                             15360.5
+The Spinach Pesto Pizza                                             15596.0
+
+(5 rows affected)
+pizza_name                                         Total_Pizzas_Sold
+-------------------------------------------------- -----------------
+The Classic Deluxe Pizza                                        2453
+The Barbecue Chicken Pizza                                      2432
+The Hawaiian Pizza                                              2422
+The Pepperoni Pizza                                             2418
+The Thai Chicken Pizza                                          2371
+
+(5 rows affected)
+pizza_name                                         Total_Pizzas_Sold
+-------------------------------------------------- -----------------
+The Brie Carre Pizza                                             490
+The Mediterranean Pizza                                          934
+The Calabrese Pizza                                              937
+The Spinach Supreme Pizza                                        950
+The Soppressata Pizza                                            961
+
+(5 rows affected)
+pizza_name                                         Total_Orders
+-------------------------------------------------- ------------
+The Classic Deluxe Pizza                                   2329
+The Hawaiian Pizza                                         2280
+The Pepperoni Pizza                                        2278
+The Barbecue Chicken Pizza                                 2273
+The Thai Chicken Pizza                                     2225
+
+(5 rows affected)
+pizza_name                                         Total_Orders
+-------------------------------------------------- ------------
+The Brie Carre Pizza                                        480
+The Mediterranean Pizza                                     912
+The Calabrese Pizza                                         918
+The Spinach Supreme Pizza                                   918
+The Chicken Pesto Pizza                                     938
+
+(5 rows affected)
+pizza_name                                         Total_Orders
+-------------------------------------------------- ------------
+The Pepperoni, Mushroom, and Peppers Pizza                 1316
+The Greek Pizza                                            1361
+The Italian Capocollo Pizza                                1380
+The Napolitana Pizza                                       1421
+The Big Meat Pizza                                         1811
+
+(5 rows affected)
+pizza_category                                     Total_Pizzas_Sold
+-------------------------------------------------- -----------------
+Classic                                                         1178
+Supreme                                                          964
+Veggie                                                           944
+Chicken                                                          875
+
+(4 rows affected)
+Total_Revenue       
+--------------------
+            30077.90
+
+(1 rows affected)
+pizza_category                                     Revenue_Percent     
+-------------------------------------------------- --------------------
+Classic                                                           26.61
+Supreme                                                           25.66
+Veggie                                                            24.00
+Chicken                                                           23.74
+
+(4 rows affected)
