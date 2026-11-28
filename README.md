@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/SQL%20Server-T--SQL-CC2927?logo=microsoftsqlserver&logoColor=white" alt="SQL Server">
   <img src="https://img.shields.io/badge/Power%20BI-Dashboard-F2C811?logo=powerbi&logoColor=black" alt="Power BI">
-  <img src="https://img.shields.io/badge/Excel-PivotChart%20%7C%20VBA-217346?logo=microsoftexcel&logoColor=white" alt="Excel">
+  <img src="https://img.shields.io/badge/Excel-PivotChart%20%7C%20Slicer-217346?logo=microsoftexcel&logoColor=white" alt="Excel">
   <img src="https://img.shields.io/badge/UAT-20%20test%20cases-2563EB" alt="UAT">
 </p>
 
@@ -36,7 +36,7 @@
 | Phân tích yêu cầu nghiệp vụ | [6 user story, 8 yêu cầu chức năng, 9 quy tắc nghiệp vụ](01_Documents/Business_Requirements.md), [từ điển KPI](01_Documents/KPI_Definitions.md) |
 | SQL (T-SQL) | [Kiểm tra chất lượng dữ liệu](03_SQL/01_data_quality.sql), [chuẩn hóa](03_SQL/02_data_cleaning.sql), [17 truy vấn phân tích](03_SQL/03_business_analysis.sql): aggregate, `COUNT(DISTINCT)`, subquery, `TOP N` |
 | Power BI | [Báo cáo 2 trang](04_PowerBI): measure KPI, card, donut, funnel, area chart, slicer, điều hướng trang |
-| Excel nâng cao | [Dashboard 1 trang](05_Excel): PivotTable, PivotChart, Slicer dùng chung PivotCache, công thức insight động, VBA tự động dựng dashboard |
+| Excel nâng cao | [Dashboard 1 trang](05_Excel): PivotTable, PivotChart, Slicer dùng chung PivotCache, khung insight tự cập nhật |
 | Kiểm thử và đối chiếu số liệu | [Đối chiếu KPI](06_UAT/Test_Evidence/KPI_Reconciliation_2026-09-28.md), [20 test case UAT](06_UAT/UAT_Test_Cases.md), truy vết yêu cầu → SQL → test |
 | Trình bày insight | 4 nhận xét kinh doanh định lượng kèm đề xuất hành động (bên dưới) |
 
@@ -95,7 +95,7 @@
       <br><br><a href="04_PowerBI"><b>Xem phần Power BI →</b></a>
     </td>
     <td>
-      Dashboard 1 trang: 5 KPI, 8 PivotChart, 2 slicer lọc toàn bộ, khung Key Insights tự cập nhật; macro VBA dựng lại dashboard trong 1 lần chạy.
+      Dashboard 1 trang: 5 KPI, 8 PivotChart, 2 slicer lọc toàn bộ, khung Key Insights tự cập nhật theo slicer.
       <br><br><a href="05_Excel"><b>Xem phần Excel →</b></a>
     </td>
   </tr>
@@ -134,7 +134,7 @@ Pizza----sale
 ├── 02_Data        Dữ liệu nguồn (.xlsx, .csv mẫu), từ điển dữ liệu
 ├── 03_SQL         Script kiểm tra, chuẩn hóa, 17 truy vấn phân tích
 ├── 04_PowerBI     File .pbix, ảnh dashboard, ghi chú rà soát
-├── 05_Excel       Dashboard Excel, macro VBA, ảnh dashboard
+├── 05_Excel       Dashboard Excel, ảnh dashboard
 ├── 06_UAT         Test case, bằng chứng kiểm thử, đối chiếu KPI
 ├── assets         Banner README
 └── README.md

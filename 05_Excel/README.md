@@ -9,7 +9,6 @@ Dashboard một trang dựng hoàn toàn trên Excel (PivotTable, PivotChart, Sl
 | File | Mô tả |
 | --- | --- |
 | `Pizza_Excel_Dashboard.xlsx` | File dashboard hoàn chỉnh |
-| `BuildPizzaDashboard.bas` | Macro VBA dựng lại toàn bộ dashboard từ bảng `pizza_sales` (chạy lại được nhiều lần) |
 | `dashboard_background.png` | Ảnh nền bố cục 1920×1080 đặt ở ô A1 của sheet Dashboard |
 
 ## Cấu trúc workbook
@@ -51,20 +50,11 @@ Các con số khớp với kết quả SQL và Power BI ở [06_UAT](../06_UAT/T
 
 ## Key Insights tự động
 
-Khung insight bên trái liên kết tới ô công thức trên sheet `KPI` (INDEX/MATCH trên kết quả pivot), nên khi chọn slicer khác, nội dung đổi theo. Ví dụ với toàn bộ dữ liệu:
+Khung insight bên trái liên kết tới ô công thức trên sheet `KPI`, nên khi chọn slicer khác, nội dung đổi theo. Ví dụ với toàn bộ dữ liệu:
 
 - Orders peak on Friday and Thursday. Busiest hours: 12 PM and 1 PM.
 - Best month: Jul · Lowest month: Oct
 - Best seller: The Classic Deluxe Pizza · Worst seller: The Brie Carre Pizza
-
-## Dựng lại dashboard bằng macro
-
-1. Mở workbook có bảng `pizza_sales`, sheet `KPI` và sheet `Dashboard`.
-2. Chèn `dashboard_background.png` vào sheet `Dashboard` tại ô A1, giữ kích thước gốc (20″ × 11,25″).
-3. `Alt+F11` → **File → Import File…** → chọn `BuildPizzaDashboard.bas` → đặt con trỏ trong `BuildPizzaDashboard` và nhấn `F5`.
-4. Lưu lại dạng `.xlsx` và chọn **Save and erase features** để bỏ macro khỏi file.
-
-Macro xóa mọi đối tượng nó tạo (tên bắt đầu bằng `PZ_`) trước khi dựng lại, nên có thể chạy nhiều lần.
 
 ## Ghi chú thiết kế
 
