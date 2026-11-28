@@ -36,6 +36,12 @@ Phân tích 48.620 dòng bán hàng (21.350 đơn, năm 2015) để trả lời 
 
 Ảnh ở phạm vi toàn năm 2015, tất cả danh mục.
 
+### Phiên bản Excel
+
+![Excel dashboard](06_Images/excel_dashboard.png)
+
+Dashboard một trang trên Excel (PivotTable, PivotChart, Slicer): 5 KPI, 8 biểu đồ, bộ lọc danh mục và size, khung Key Insights tự cập nhật theo bộ lọc. Chi tiết và macro dựng lại: [07_Excel_Dashboard](07_Excel_Dashboard).
+
 ## Quy trình
 
 **Yêu cầu nghiệp vụ → định nghĩa KPI → SQL → Power BI → đối chiếu và UAT → nhận xét kinh doanh**
@@ -44,6 +50,7 @@ Phân tích 48.620 dòng bán hàng (21.350 đơn, năm 2015) để trả lời 
 2. Chuẩn hóa định nghĩa 5 KPI, phạm vi bộ lọc và cách xử lý dữ liệu rỗng.
 3. Kiểm tra chất lượng dữ liệu, chuẩn hóa và tổng hợp bằng SQL Server.
 4. Dựng báo cáo Power BI 2 trang: xu hướng theo thời gian, cơ cấu doanh thu, xếp hạng sản phẩm.
+   Dựng thêm dashboard Excel một trang bằng PivotTable, PivotChart và Slicer.
 5. Đối chiếu số liệu giữa SQL, Excel và Power BI; thiết kế 20 test case UAT.
 
 Ví dụ truy vết: câu hỏi "Tháng nào nhiều đơn nhất?" → số đơn được định nghĩa bằng mã đơn duy nhất (FR03) → tổng hợp SQL theo tháng (truy vấn C) → đối chiếu từng điểm trên biểu đồ (TC07).
@@ -83,3 +90,4 @@ ORDER BY Order_Hour;
 | [04_UAT](04_UAT) | Test case, bằng chứng kiểm thử, tài liệu UAT gốc |
 | [05_PowerBI](05_PowerBI) | [File dashboard .pbix](05_PowerBI/Pizza_Order_Dashboard.pbix), ghi chú rà soát |
 | [06_Images](06_Images) | Ảnh dashboard |
+| [07_Excel_Dashboard](07_Excel_Dashboard) | [File dashboard Excel](07_Excel_Dashboard/Pizza_Excel_Dashboard.xlsx), [macro dựng lại](07_Excel_Dashboard/BuildPizzaDashboard.bas), ảnh nền bố cục |
