@@ -7,7 +7,7 @@
 - SQL Server: bảng pizza_sales trong database chứa dữ liệu dự án.
 - A–E, G–L dùng toàn bộ nguồn năm 2015; F chỉ dùng tháng 2; ví dụ cuối chỉ dùng Classic.
 - Bằng chứng chạy hiện tại: [Current_SQL_Results.txt](Test_Evidence/Current_SQL_Results.txt).
-- Ảnh đang có: [Home](../06_Images/dashboard_overview.png), [Products](../06_Images/dashboard_products.png). Chưa có ảnh retest tương tác mới.
+- Ảnh đang có: [Home](../04_PowerBI/images/dashboard_overview.png), [Products](../04_PowerBI/images/dashboard_products.png). Chưa có ảnh retest tương tác mới.
 - Pass: đáp ứng toàn bộ tiêu chí và có bằng chứng; Fail: có sai lệch quan sát được; Blocked: thiếu điều kiện thực hiện; Not Run: chưa chạy đầy đủ cả SQL và Power BI.
 - Với TC01–TC13, mặc định đối chiếu toàn năm 2015, All. TC10 kiểm tra chính sự khác biệt phạm vi của F.
 
