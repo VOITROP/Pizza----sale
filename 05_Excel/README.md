@@ -1,8 +1,8 @@
-# Excel Dashboard — Pizza Sales 2015
+# 📗 Excel — Dashboard một trang
 
 Dashboard một trang dựng hoàn toàn trên Excel (PivotTable, PivotChart, Slicer), dùng cùng bộ dữ liệu `pizza_sales` với phần SQL và Power BI. Mọi KPI và biểu đồ lọc theo slicer, khung **Key Insights** tự cập nhật theo lựa chọn.
 
-![Excel dashboard](../06_Images/excel_dashboard.png)
+![Excel dashboard](images/excel_dashboard.png)
 
 ## Nội dung thư mục
 
@@ -35,7 +35,7 @@ Tất cả pivot dùng chung một PivotCache, nên hai slicer **Pizza Category*
 | Total Orders | Tổng cột phụ `total_orders` (= 1 ÷ số dòng của mỗi đơn, nên tổng bằng số `order_id` duy nhất) | 21.350 |
 | Avg Pizzas Per Order | Total Pizzas Sold ÷ Total Orders | 2,32 |
 
-Các con số khớp với kết quả SQL và Power BI ở [04_UAT](../04_UAT/Test_Summary.md).
+Các con số khớp với kết quả SQL và Power BI ở [06_UAT](../06_UAT/Test_Summary.md).
 
 ## Biểu đồ và câu hỏi trả lời
 

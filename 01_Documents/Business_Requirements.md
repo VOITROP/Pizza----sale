@@ -307,5 +307,5 @@ Dự án được ghi nhận hoàn tất kiểm thử khi:
 - TC14 đến TC16 được chạy với bằng chứng SQL và Power BI cùng phạm vi.
 - TC19 và TC20 được chạy hoặc có quyết định loại khỏi phạm vi kèm lý do.
 - Các test còn Not Run được chạy và có bằng chứng; không còn lỗi làm sai KPI hoặc phạm vi bộ lọc.
-- Kết quả cuối cùng được cập nhật trong `04_UAT/Test_Summary.md`.
+- Kết quả cuối cùng được cập nhật trong `06_UAT/Test_Summary.md`.
 
